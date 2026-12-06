@@ -1,6 +1,6 @@
 ### Welcome to my GitHub Page
 
-<img src="img/fotoprofiloelena.png" alt="foto profilo">
+<img src="img/fotoprofiloelena.png" width="150" align= "left" alt="foto profilo">
 
 I studied at [University of Pavia](https://portale.unipv.it/it) for my bachelor's degree in communication, innovation and multimediality. I am currently pursuing my studies in corporate communication at [university of Milan](https://www.unimi.it/it).
 
