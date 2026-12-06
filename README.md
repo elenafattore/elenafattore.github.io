@@ -1,5 +1,7 @@
 ### Welcome to my GitHub Page
 
+<img src="img/fotoprofiloelena.png" alt="foto profilo">
+
 I studied at [University of Pavia](https://portale.unipv.it/it) for my bachelor's degree in communication, innovation and multimediality. I am currently pursuing my studies in corporate communication at [university of Milan](https://www.unimi.it/it).
 
 I've recentely won a marketing prize with [Società Italiana di marketing](https://www.simktg.it/) in collaboration with [Dole Italia](https://www.dole.com/it-it)
