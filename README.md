@@ -1,4 +1,4 @@
-### Welcome to my GitHub Page
+## Welcome to my GitHub Page
 
 <style>
    body {
