@@ -111,7 +111,7 @@
 
 ## Academic Highlights & Thesis
 
-My undergraduate thesis explored **sport as an emotional trigger** in the attention economy, analyzing non-endemic brand campaigns for **Milano Cortina 2026** (Poste Italiane, Esselunga, Airbnb, Samsung). 
+My undergraduate thesis explored "**Sport as an emotional trigger**" in the attention economy, analyzing non-endemic brand campaigns for **Milano Cortina 2026** (Poste Italiane, Esselunga, Airbnb, Samsung). 
 
 Recentely I have won a marketing prize organized by the [Italian Marketing Society](https://www.simktg.it/) in 2026 with the [Dole Italia](https://www.dole.com/it-it) corporate case study, through the development of a strategy centered on sport to connect the brand with the Gen Z target audience
 
