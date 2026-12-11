@@ -1,6 +1,5 @@
 ### Welcome to my GitHub Page
 
-<img src="img/fotoprofiloelena.png" width="150" align= "left" alt="foto profilo">
 <style>
    body {
     background-color: #f6f1ea; 
@@ -71,9 +70,15 @@
   }
 
 </style>
+<div class="hero">
+  <img src="img/fotoprofiloelena.png" alt="foto profilo Elena Fattore">
+  <div>
+    <h3>Welcome to my GitHub Page</h3>
+    <p>I studied at <a href="https://portale.unipv.it/it">University of Pavia</a> for my bachelor’s degree in Communication, Innovation and Multimediality (110/110 cum Laude). I am currently pursuing my Master's degree in Public and Corporate Communication at the <a href="https://www.unimi.it/it">University of Milan</a>.</p>
+  </div>
+</div>
 
-I studied at [University of Pavia](https://portale.unipv.it/it) for my bachelor's degree in communication, innovation and multimediality. I am currently pursuing my studies in corporate communication at [university of Milan](https://www.unimi.it/it).
-
+---
 
 ## Work & Practical Experience
 
@@ -108,7 +113,8 @@ I studied at [University of Pavia](https://portale.unipv.it/it) for my bachelor'
 ## Academic Highlights & Thesis
 
 My undergraduate thesis explored **sport as an emotional trigger** in the attention economy, analyzing non-endemic brand campaigns for **Milano Cortina 2026** (Poste Italiane, Esselunga, Airbnb, Samsung). 
-Recentely I have won a marketing prize organized by the Italian Marketing Society
+
+Recentely I have won a marketing prize organized by the [Italian Marketing Society](https://www.simktg.it/) in 2026 with the [Dole Italia](https://www.dole.com/it-it) corporate case study, through the development of a strategy centered on sport to connect the brand with the Gen Z target audience
 
 <div class="gallery" markdown="1">
   <img src="img/foto premio marketing .jpeg" alt="Premio Marketing Dole Italia">
