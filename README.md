@@ -73,7 +73,6 @@
 <div class="hero">
   <img src="img/fotoprofiloelena.png" alt="foto profilo Elena Fattore">
   <div>
-    <h3>Welcome to my GitHub Page</h3>
     <p>I studied at <a href="https://portale.unipv.it/it">University of Pavia</a> for my bachelor’s degree in Communication, Innovation and Multimediality (110/110 cum Laude). I am currently pursuing my Master's degree in Public and Corporate Communication at the <a href="https://www.unimi.it/it">University of Milan</a>.</p>
   </div>
 </div>
@@ -125,7 +124,7 @@ Recentely I have won a marketing prize organized by the [Italian Marketing Socie
 
 ## Beyond University
 
-* **Music:** My favourite Italian singer is [Pino Daniele](https://it.wikipedia.org/wiki/Pino_Daniele) and I'd like to suggest listing to a specific song that has my whole heart: [Sara non piangere](https://www.youtube.com/watch?v=TgZD12mEFm4), while internationally I listen mostly to [Justin Bieber](https://open.spotify.com/).
+* **Music:** My favourite Italian singer is [Pino Daniele](https://it.wikipedia.org/wiki/Pino_Daniele) and I'd like to suggest listing to a specific song that has my whole heart: ["Sara non piangere"](https://www.youtube.com/watch?v=TgZD12mEFm4), while internationally I love listening to [Justin Bieber](https://open.spotify.com/) and [Oasis](https://it.wikipedia.org/wiki/Oasis).
 * **Sports & Fitness:** Passionate about football, running, and sports marketing.
 * **Certifications:** Inside LVMH Certificate · Google Digital Marketing · Pearson English International Certificate.
 
