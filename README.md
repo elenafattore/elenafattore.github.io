@@ -3,7 +3,7 @@
 <img src="img/fotoprofiloelena.png" width="150" align= "left" alt="foto profilo">
 <style>
    body {
-    background-color: #f6f1ea; /* Sfondo beige caldo ed elegante */
+    background-color: #f6f1ea; 
     color: #2c2a29;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.65;
@@ -30,7 +30,6 @@
   a:hover {
     text-decoration: underline;
   }
-  /* Stile per l'intestazione con foto a sinistra */
   .hero {
     display: flex;
     align-items: center;
@@ -48,16 +47,14 @@
     border-radius: 12px;
     flex-shrink: 0;
   }
-  /* Stile per riquadri ordinati (esperienze e progetti) */
-  .card {
+ .card {
     background-color: #fdfbf7;
     padding: 18px 22px;
     border-radius: 10px;
     border: 1px solid #e6ddd0;
     margin-bottom: 16px;
   }
-  /* Griglia per affiancare 2 o 3 immagini */
-  .gallery {
+   .gallery {
     display: flex;
     gap: 16px;
     margin-top: 15px;
@@ -77,16 +74,10 @@
 
 I studied at [University of Pavia](https://portale.unipv.it/it) for my bachelor's degree in communication, innovation and multimediality. I am currently pursuing my studies in corporate communication at [university of Milan](https://www.unimi.it/it).
 
-I've recentely won a marketing prize with [Società Italiana di marketing](https://www.simktg.it/) in collaboration with [Dole Italia](https://www.dole.com/it-it)
-
-I love sport, The topic of my undergraduate thesis was, in fact, sport as an emotional trigger: the case of non-endemic brands at [Milano Cortina 2026](https://www.olympics.com/it/olympic-games/milano-cortina-2026)
-
-My favourite italian singer is [Pino Daniele](https://it.wikipedia.org/wiki/Pino_Daniele).
-Internaltionally the singer I listen to the most is [Justin Bieber](https://it.wikipedia.org/wiki/Justin_Bieber).
 
 ## Work & Practical Experience
 
-<div class="card">
+<div class="card" markdown="1">
 
 ### Project Manager (TikTok Team) — Jeco Pavia
 *2026*
@@ -95,7 +86,7 @@ Internaltionally the singer I listen to the most is [Justin Bieber](https://it.w
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 ### Academic Tutor & Front-Office Librarian — University of Pavia
 *2025 – 2026*
@@ -104,7 +95,7 @@ Internaltionally the singer I listen to the most is [Justin Bieber](https://it.w
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 ### Matchday Steward — Inter (San Siro Stadium, Milan)
 *2026*
@@ -116,17 +107,19 @@ Internaltionally the singer I listen to the most is [Justin Bieber](https://it.w
 
 ## Academic Highlights & Thesis
 
-My undergraduate thesis explored **sport as an emotional trigger** in the attention economy, analyzing non-endemic brand campaigns for **Milano Cortina 2026** (Poste Italiane, Esselunga, Airbnb, Samsung).
+My undergraduate thesis explored **sport as an emotional trigger** in the attention economy, analyzing non-endemic brand campaigns for **Milano Cortina 2026** (Poste Italiane, Esselunga, Airbnb, Samsung). 
+Recentely I have won a marketing prize organized by the Italian Marketing Society
 
-<div class="gallery">
-  <img src="FOTO_PREMIO_MARKETING.jpg" alt="Premio Marketing Dole Italia">
-  <img src="FOTO_LAUREA_O_UNIVERSITA.jpg" alt="Università">
+<div class="gallery" markdown="1">
+  <img src="img/foto premio marketing .jpeg" alt="Premio Marketing Dole Italia">
+  <img src="img/foto laurea- Elena.jpeg" alt="Foto laurea">
 </div>
 
 ---
 
 ## Beyond University
 
-* **Music:** My favourite Italian singer is [Pino Daniele](https://open.spotify.com/), while internationally I listen mostly to [Justin Bieber](https://open.spotify.com/).
+* **Music:** My favourite Italian singer is [Pino Daniele](https://it.wikipedia.org/wiki/Pino_Daniele) and I'd like to suggest listing to a specific song that has my whole heart: [Sara non piangere](https://www.youtube.com/watch?v=TgZD12mEFm4), while internationally I listen mostly to [Justin Bieber](https://open.spotify.com/).
 * **Sports & Fitness:** Passionate about football, running, and sports marketing.
 * **Certifications:** Inside LVMH Certificate · Google Digital Marketing · Pearson English International Certificate.
+
