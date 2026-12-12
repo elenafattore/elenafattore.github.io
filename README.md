@@ -4,11 +4,11 @@
     color: #2c2a29;
   }
   a {
-    color: #E0D0C1; 
+    color: #9e8870; 
     font-weight: 500;
   }
   a:hover {
-    color: #4A3E35;
+    color: #5c3d28;
     text-decoration: underline;
   }
   
