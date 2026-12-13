@@ -88,7 +88,7 @@ Recently I won a marketing prize organized by the [Italian Marketing Society](ht
 ---
 ## Where I Study
 <div class="photo-setting">
-<img src="img/sede-unimi.jpg" alt="Conservatorio Campus, University of Milan">
+<img src="img/foto dipartimento scienze politiche.jpg" alt="Conservatorio Campus, University of Milan">
 </div>
 
 *Department of Social and Political Sciences — Via Conservatorio 7, Milan*
